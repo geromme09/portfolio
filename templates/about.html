@@ -1,0 +1,64 @@
+{{ define "about" }}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ .Title }} | Gerome Beligon</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            canvas: "#f4efe7",
+            ink: "#1f2937",
+            moss: "#22433b",
+            clay: "#b86b4b",
+            sand: "#e7dac8"
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="min-h-screen bg-canvas text-ink">
+  <header class="mx-auto flex max-w-6xl items-center justify-between px-6 py-6 lg:px-8">
+    <a href="/" class="text-sm font-semibold uppercase tracking-[0.35em] text-moss">GB</a>
+    <nav class="flex items-center gap-4 text-sm text-ink/70">
+      <a href="/" class="{{ if eq .ActivePage "home" }}text-moss{{ end }}">Home</a>
+      <a href="/projects" class="{{ if eq .ActivePage "projects" }}text-moss{{ end }}">Projects</a>
+      <a href="/about" class="{{ if eq .ActivePage "about" }}text-moss{{ end }}">About</a>
+      <a href="/contact" class="{{ if eq .ActivePage "contact" }}text-moss{{ end }}">Contact</a>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-5xl px-6 pb-20 pt-10 lg:px-8">
+    <section class="grid gap-8 lg:grid-cols-[1fr_0.85fr] lg:items-start">
+      <div>
+        <p class="text-sm font-medium uppercase tracking-[0.35em] text-clay">About</p>
+        <h1 class="mt-3 text-5xl font-semibold leading-tight">I build dependable Go applications and care deeply about making them pleasant to use.</h1>
+        <p class="mt-6 text-lg leading-8 text-ink/75">This page is where your story can live: what kind of problems you enjoy, how you work with teams, and the kind of systems you want to build more of.</p>
+      </div>
+      <div class="rounded-[2rem] border border-ink/10 bg-white/80 p-6">
+        <p class="text-xs uppercase tracking-[0.3em] text-moss/70">Quick Profile</p>
+        <div class="mt-5 space-y-4">
+          <div>
+            <p class="text-sm text-ink/55">Primary Stack</p>
+            <p class="mt-1 font-semibold">Go, APIs, SQL, internal tooling</p>
+          </div>
+          <div>
+            <p class="text-sm text-ink/55">Working Style</p>
+            <p class="mt-1 font-semibold">Reliable delivery, thoughtful structure, practical collaboration</p>
+          </div>
+          <div>
+            <p class="text-sm text-ink/55">Portfolio Goal</p>
+            <p class="mt-1 font-semibold">Show product thinking, not just code output</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
+{{ end }}

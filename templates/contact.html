@@ -1,0 +1,90 @@
+{{ define "contact" }}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ .Title }} | Geromme Beligon</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["Instrument Sans", "ui-sans-serif", "system-ui", "sans-serif"]
+          },
+          colors: {
+            canvas: "#f4efe8",
+            paper: "#faf7f2",
+            ink: "#171c19",
+            muted: "#5f665f",
+            line: "#d8d1c6",
+            moss: "#1f4b3c",
+            forest: "#17372d"
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="min-h-screen bg-canvas font-sans text-ink antialiased selection:bg-moss/15">
+  <header class="border-b border-line/80">
+    <div class="mx-auto flex max-w-6xl flex-col gap-6 px-6 py-6 md:flex-row md:items-end md:justify-between lg:px-8">
+      <a href="/" class="block">
+        <span class="block text-lg font-semibold tracking-[-0.02em] text-ink">Geromme Beligon</span>
+        <span class="mt-1 block text-sm text-muted">Backend Engineer</span>
+      </a>
+      <nav class="flex flex-wrap gap-6 text-sm text-muted">
+        <a href="/" class="transition-all duration-200 hover:text-moss hover:opacity-80">Home</a>
+        <a href="/projects" class="transition-all duration-200 hover:text-moss hover:opacity-80">Projects</a>
+        <a href="/about" class="transition-all duration-200 hover:text-moss hover:opacity-80">About</a>
+        <a href="/contact" class="text-moss">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-6 py-24 lg:px-8">
+    <section class="grid gap-8 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:items-start">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.36em] text-moss">Contact</p>
+        <h1 class="mt-4 max-w-2xl text-4xl font-semibold leading-tight tracking-tight text-ink sm:text-5xl">
+          Let&apos;s build something reliable.
+        </h1>
+        <p class="mt-5 max-w-xl text-base leading-7 text-muted sm:text-lg">
+          If you need backend systems, internal tools, or product-focused engineering support, let&apos;s talk.
+        </p>
+      </div>
+
+      <div class="space-y-5 border-t border-zinc-200 pt-5 lg:pt-0">
+        <div class="border-b border-zinc-200 pb-5">
+          <p class="text-sm text-muted">Email</p>
+          <a href="mailto:hello@geromme.dev" class="mt-2 block font-medium text-ink transition-all duration-200 hover:text-moss hover:opacity-80">
+            hello@geromme.dev
+          </a>
+        </div>
+        <div class="border-b border-zinc-200 pb-5">
+          <p class="text-sm text-muted">GitHub</p>
+          <a href="https://github.com/gerommebeligon" class="mt-2 block font-medium text-ink transition-all duration-200 hover:text-moss hover:opacity-80">
+            github.com/gerommebeligon
+          </a>
+        </div>
+        <div class="pb-1">
+          <p class="text-sm text-muted">LinkedIn</p>
+          <a href="https://linkedin.com/in/gerommebeligon" class="mt-2 block font-medium text-ink transition-all duration-200 hover:text-moss hover:opacity-80">
+            linkedin.com/in/gerommebeligon
+          </a>
+        </div>
+        <div class="pt-1">
+          <a href="mailto:hello@geromme.dev" class="inline-flex items-center justify-center rounded-full bg-moss px-6 py-3 text-sm font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-forest">
+            Get in Touch
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
+{{ end }}
